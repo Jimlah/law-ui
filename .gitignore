@@ -9,6 +9,7 @@ dist-ssr
 .wrangler
 .output
 .vinxi
+.netlify
 __unconfig*
 todos.json
 .playwright-cli/
@@ -16,3 +17,6 @@ todos.json
 .vscode/
 .cta.json
 *.png
+
+# Local Netlify folder
+.netlify
