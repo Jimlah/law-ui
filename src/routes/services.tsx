@@ -62,16 +62,16 @@ function ServicesPage() {
       <section className="relative min-h-[60vh] flex flex-col items-center justify-center overflow-hidden px-4">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,rgba(201,164,92,0.07)_0%,transparent_55%)]" />
-          <div className="absolute bottom-0 left-0 right-0 h-[50vh] bg-gradient-to-t from-[#0b0d14] via-[#0b0d14]/80 to-transparent" />
+          <div className="absolute bottom-0 left-0 right-0 h-[50vh] bg-gradient-to-t from-[var(--bg)] via-[var(--bg-80)] to-transparent" />
         </div>
         <div className="relative z-10 text-center max-w-[64rem] mx-auto">
-          <span className="inline-flex items-center gap-2 text-[#c9a45c] text-[0.7rem] tracking-[0.35em] uppercase font-semibold mb-6">
-            <span className="w-6 h-px bg-[#c9a45c]/40" />
+          <span className="inline-flex items-center gap-2 text-[var(--gold)] text-[0.7rem] tracking-[0.35em] uppercase font-semibold mb-6">
+            <span className="w-6 h-px bg-[var(--gold)]/40" />
             Practice Areas
-            <span className="w-6 h-px bg-[#c9a45c]/40" />
+            <span className="w-6 h-px bg-[var(--gold)]/40" />
           </span>
-          <h1 className="font-display text-[clamp(2.5rem,6vw,5rem)] font-semibold text-[#f0e6d8] leading-[0.95] mb-6">Our Services</h1>
-          <p className="text-[#8a7e72] text-base sm:text-lg max-w-2xl mx-auto leading-[1.7]">
+          <h1 className="font-display text-[clamp(2.5rem,6vw,5rem)] font-semibold text-[var(--text-primary)] leading-[0.95] mb-6">Our Services</h1>
+          <p className="text-[var(--text-secondary)] text-base sm:text-lg max-w-2xl mx-auto leading-[1.7]">
             We pride ourselves on providing our clients with qualitative service within the shortest possible time. Our expertise spans multiple areas of law.
           </p>
         </div>
@@ -80,9 +80,9 @@ function ServicesPage() {
       <section className="relative py-32 sm:py-40 px-4">
         <div className="max-w-[72rem] mx-auto">
           <div className="text-center mb-20 sm:mb-24">
-            <p className="text-[#c9a45c] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Primary Practice</p>
-            <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[#f0e6d8] mb-6 abyss-reveal">Core Areas of Law</h2>
-            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[rgba(201,164,92,0.4)] to-transparent mx-auto abyss-reveal" />
+            <p className="text-[var(--gold)] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Primary Practice</p>
+            <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[var(--text-primary)] mb-6 abyss-reveal">Core Areas of Law</h2>
+            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[var(--gold-text-40)] to-transparent mx-auto abyss-reveal" />
           </div>
 
           <div className="space-y-8">
@@ -90,13 +90,13 @@ function ServicesPage() {
               <div key={area.title} className="vault-drawer p-8 sm:p-12 rounded-sm abyss-reveal" style={{ transitionDelay: `${i * 100 + 200}ms` }}>
                 <div className="absolute top-0 right-0 w-64 h-64 bg-[radial-gradient(circle,rgba(201,164,92,0.03),transparent_70%)] -translate-y-1/4 translate-x-1/4" />
                 <div className="flex items-center gap-3 mb-6">
-                  <area.icon className="w-7 h-7 text-[#c9a45c] opacity-70" />
-                  <h3 className="font-display text-[1.8rem] sm:text-[2.2rem] font-semibold text-[#f0e6d8] leading-tight">{area.title}</h3>
+                  <area.icon className="w-7 h-7 text-[var(--gold)] opacity-70" />
+                  <h3 className="font-display text-[1.8rem] sm:text-[2.2rem] font-semibold text-[var(--text-primary)] leading-tight">{area.title}</h3>
                 </div>
-                <p className="text-[#8a7e72] text-[0.9375rem] leading-[1.7] mb-8 max-w-3xl">{area.desc}</p>
+                <p className="text-[var(--text-secondary)] text-[0.9375rem] leading-[1.7] mb-8 max-w-3xl">{area.desc}</p>
                 <div className="flex flex-wrap gap-3">
                   {area.highlights.map((h) => (
-                    <span key={h} className="bg-[rgba(201,164,92,0.06)] border border-[rgba(201,164,92,0.15)] text-[#c9a45c] text-[0.7rem] tracking-[0.1em] uppercase font-semibold px-4 py-2 rounded-sm">
+                    <span key={h} className="bg-[var(--gold-ghost)] border border-[var(--gold-border)] text-[0.7rem] tracking-[0.1em] uppercase font-semibold px-4 py-2 rounded-sm">
                       {h}
                     </span>
                   ))}
@@ -110,17 +110,17 @@ function ServicesPage() {
       <section className="relative py-32 sm:py-40 px-4">
         <div className="max-w-[72rem] mx-auto">
           <div className="text-center mb-20 sm:mb-24">
-            <p className="text-[#c9a45c] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Also Offering</p>
-            <h2 className="font-display text-[clamp(2rem,4vw,3rem)] font-semibold text-[#f0e6d8] mb-6 abyss-reveal">Additional Services</h2>
-            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[rgba(201,164,92,0.4)] to-transparent mx-auto abyss-reveal" />
+            <p className="text-[var(--gold)] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Also Offering</p>
+            <h2 className="font-display text-[clamp(2rem,4vw,3rem)] font-semibold text-[var(--text-primary)] mb-6 abyss-reveal">Additional Services</h2>
+            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[var(--gold-text-40)] to-transparent mx-auto abyss-reveal" />
           </div>
 
           <div className="grid md:grid-cols-3 gap-5">
             {additionalAreas.map((area, i) => (
               <div key={area.title} className="vault-drawer p-8 sm:p-10 rounded-sm abyss-reveal" style={{ transitionDelay: `${i * 100 + 200}ms` }}>
-                <area.icon className="drawer-icon w-8 h-8 text-[#c9a45c] mb-7 opacity-60" />
-                <h3 className="font-display text-[1.5rem] font-semibold text-[#f0e6d8] mb-3 leading-tight">{area.title}</h3>
-                <p className="text-[#6a5d4e] text-[0.875rem] leading-[1.7]">{area.desc}</p>
+                <area.icon className="drawer-icon w-8 h-8 text-[var(--gold)] mb-7 opacity-60" />
+                <h3 className="font-display text-[1.5rem] font-semibold text-[var(--text-primary)] mb-3 leading-tight">{area.title}</h3>
+                <p className="text-[var(--text-muted)] text-[0.875rem] leading-[1.7]">{area.desc}</p>
               </div>
             ))}
           </div>
@@ -129,9 +129,9 @@ function ServicesPage() {
 
       <section className="relative py-32 sm:py-40 px-4">
         <div className="max-w-[56rem] mx-auto text-center">
-          <p className="text-[#c9a45c] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Our Approach</p>
-          <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[#f0e6d8] mb-6 abyss-reveal">How We Work</h2>
-          <div className="w-20 h-px bg-gradient-to-r from-transparent via-[rgba(201,164,92,0.4)] to-transparent mx-auto mb-12 abyss-reveal" />
+          <p className="text-[var(--gold)] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Our Approach</p>
+          <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[var(--text-primary)] mb-6 abyss-reveal">How We Work</h2>
+          <div className="w-20 h-px bg-gradient-to-r from-transparent via-[var(--gold-text-40)] to-transparent mx-auto mb-12 abyss-reveal" />
 
           <div className="grid md:grid-cols-2 gap-8">
             {[
@@ -142,21 +142,21 @@ function ServicesPage() {
             ].map((s, i) => (
               <div key={s.step} className="vault-drawer p-8 sm:p-10 rounded-sm abyss-reveal" style={{ transitionDelay: `${i * 100 + 200}ms` }}>
                 <div className="flex items-center gap-4 mb-5">
-                  <span className="font-display text-[2.5rem] font-semibold text-[#c9a45c] opacity-25 leading-none">{s.step}</span>
-                  <div className="flex-1 h-px bg-gradient-to-r from-[rgba(201,164,92,0.15)] to-transparent" />
+                  <span className="font-display text-[2.5rem] font-semibold text-[var(--gold)] opacity-25 leading-none">{s.step}</span>
+                  <div className="flex-1 h-px bg-gradient-to-r from-[var(--gold-divider-strong)] to-transparent" />
                 </div>
-                <h3 className="font-display text-[1.5rem] font-semibold text-[#f0e6d8] mb-3">{s.title}</h3>
-                <p className="text-[#6a5d4e] text-[0.875rem] leading-[1.7]">{s.desc}</p>
+                <h3 className="font-display text-[1.5rem] font-semibold text-[var(--text-primary)] mb-3">{s.title}</h3>
+                <p className="text-[var(--text-muted)] text-[0.875rem] leading-[1.7]">{s.desc}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="relative py-20 sm:py-28 px-4 border-t border-[rgba(201,164,92,0.06)]">
+      <section className="relative py-20 sm:py-28 px-4 border-t border-[var(--gold-border)]">
         <div className="max-w-[56rem] mx-auto text-center">
-          <h2 className="font-display text-[clamp(2rem,4vw,3rem)] font-semibold text-[#f0e6d8] mb-6 abyss-reveal">Need Legal Counsel?</h2>
-          <p className="text-[#8a7e72] text-base sm:text-lg max-w-xl mx-auto leading-[1.7] mb-10 abyss-reveal">
+          <h2 className="font-display text-[clamp(2rem,4vw,3rem)] font-semibold text-[var(--text-primary)] mb-6 abyss-reveal">Need Legal Counsel?</h2>
+          <p className="text-[var(--text-secondary)] text-base sm:text-lg max-w-xl mx-auto leading-[1.7] mb-10 abyss-reveal">
             Our expertise and competence are predicated on the diversity of clientele we have represented and continue to represent.
           </p>
           <Link to="/contact-us" className="abyss-seal-btn group inline-flex items-center gap-3 px-9 py-4 text-[0.8rem] tracking-[0.2em] uppercase font-semibold no-underline">

@@ -11,3 +11,8 @@ dist-ssr
 .vinxi
 __unconfig*
 todos.json
+.playwright-cli/
+.sisyphus/
+.vscode/
+.cta.json
+*.png

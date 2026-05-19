@@ -32,18 +32,18 @@ function TheFirmPage() {
       <section className="relative min-h-[60vh] flex flex-col items-center justify-center overflow-hidden px-4">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,rgba(201,164,92,0.07)_0%,transparent_55%)]" />
-          <div className="absolute bottom-0 left-0 right-0 h-[50vh] bg-gradient-to-t from-[#0b0d14] via-[#0b0d14]/80 to-transparent" />
-          <div className="absolute top-0 left-0 right-0 h-[30vh] bg-gradient-to-b from-[#0b0d14]/60 to-transparent" />
+          <div className="absolute bottom-0 left-0 right-0 h-[50vh] bg-gradient-to-t from-[var(--bg)] via-[var(--bg-80)] to-transparent" />
+          <div className="absolute top-0 left-0 right-0 h-[30vh] bg-gradient-to-b from-[var(--bg-60)] to-transparent" />
         </div>
-        <div className="absolute top-[20%] left-[10%] w-28 h-28 border border-[rgba(201,164,92,0.04)] rotate-12 animate-float opacity-20" />
+        <div className="absolute top-[20%] left-[10%] w-28 h-28 border border-[var(--gold-border)] rotate-12 animate-float opacity-20" />
         <div className="relative z-10 text-center max-w-[64rem] mx-auto">
-          <span className="inline-flex items-center gap-2 text-[#c9a45c] text-[0.7rem] tracking-[0.35em] uppercase font-semibold mb-6">
-            <span className="w-6 h-px bg-[#c9a45c]/40" />
+          <span className="inline-flex items-center gap-2 text-[var(--gold)] text-[0.7rem] tracking-[0.35em] uppercase font-semibold mb-6">
+            <span className="w-6 h-px bg-[var(--gold)]/40" />
             Frontliner Chambers
-            <span className="w-6 h-px bg-[#c9a45c]/40" />
+            <span className="w-6 h-px bg-[var(--gold)]/40" />
           </span>
-          <h1 className="font-display text-[clamp(2.5rem,6vw,5rem)] font-semibold text-[#f0e6d8] leading-[0.95] mb-6">The Firm</h1>
-          <p className="text-[#8a7e72] text-base sm:text-lg max-w-2xl mx-auto leading-[1.7]">
+          <h1 className="font-display text-[clamp(2.5rem,6vw,5rem)] font-semibold text-[var(--text-primary)] leading-[0.95] mb-6">The Firm</h1>
+          <p className="text-[var(--text-secondary)] text-base sm:text-lg max-w-2xl mx-auto leading-[1.7]">
             We are a full-service law firm with a team that focuses on providing innovative, result-oriented solutions to our clients.
             We do not appreciate a substitute for excellence.
           </p>
@@ -53,29 +53,29 @@ function TheFirmPage() {
       <section className="relative py-32 sm:py-40 px-4">
         <div className="max-w-[72rem] mx-auto">
           <div className="text-center mb-20 sm:mb-24">
-            <p className="text-[#c9a45c] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Vision & Mission</p>
-            <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[#f0e6d8] mb-6 abyss-reveal">Our Purpose</h2>
-            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[rgba(201,164,92,0.4)] to-transparent mx-auto abyss-reveal" />
+            <p className="text-[var(--gold)] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Vision & Mission</p>
+            <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[var(--text-primary)] mb-6 abyss-reveal">Our Purpose</h2>
+            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[var(--gold-text-40)] to-transparent mx-auto abyss-reveal" />
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 max-w-[56rem] mx-auto mb-20">
             <div className="vault-drawer p-8 sm:p-10 rounded-sm abyss-reveal">
               <div className="flex items-center gap-3 mb-5">
-                <Target className="w-5 h-5 text-[#c9a45c] opacity-50" />
-                <span className="text-[#c9a45c] text-[0.65rem] tracking-[0.2em] uppercase font-semibold">Vision</span>
+                <Target className="w-5 h-5 text-[var(--gold)] opacity-50" />
+                <span className="text-[var(--gold)] text-[0.65rem] tracking-[0.2em] uppercase font-semibold">Vision</span>
               </div>
-              <p className="font-display text-[1.4rem] font-semibold text-[#f0e6d8] mb-3">To Become One of Africa's Most Excellent Legal Services Providers</p>
-              <p className="text-[#6a5d4e] text-[0.875rem] leading-[1.7]">
+              <p className="font-display text-[1.4rem] font-semibold text-[var(--text-primary)] mb-3">To Become One of Africa's Most Excellent Legal Services Providers</p>
+              <p className="text-[var(--text-muted)] text-[0.875rem] leading-[1.7]">
                 Our vision drives every engagement. We aspire to set the standard for legal practice across the continent, combining deep expertise with an unwavering commitment to justice.
               </p>
             </div>
             <div className="vault-drawer p-8 sm:p-10 rounded-sm abyss-reveal" style={{ transitionDelay: '100ms' }}>
               <div className="flex items-center gap-3 mb-5">
-                <Scale className="w-5 h-5 text-[#c9a45c] opacity-50" />
-                <span className="text-[#c9a45c] text-[0.65rem] tracking-[0.2em] uppercase font-semibold">Mission</span>
+                <Scale className="w-5 h-5 text-[var(--gold)] opacity-50" />
+                <span className="text-[var(--gold)] text-[0.65rem] tracking-[0.2em] uppercase font-semibold">Mission</span>
               </div>
-              <p className="font-display text-[1.4rem] font-semibold text-[#f0e6d8] mb-3">Simplifying Legal Complexities for Optimum Results</p>
-              <p className="text-[#6a5d4e] text-[0.875rem] leading-[1.7]">
+              <p className="font-display text-[1.4rem] font-semibold text-[var(--text-primary)] mb-3">Simplifying Legal Complexities for Optimum Results</p>
+              <p className="text-[var(--text-muted)] text-[0.875rem] leading-[1.7]">
                 Our mission is to be a commercial and dispute resolution firm that simplifies legal complexities for our clients to achieve optimum results, with fairness and honesty.
               </p>
             </div>
@@ -86,17 +86,17 @@ function TheFirmPage() {
       <section className="relative py-32 sm:py-40 px-4">
         <div className="max-w-[72rem] mx-auto">
           <div className="text-center mb-20 sm:mb-24">
-            <p className="text-[#c9a45c] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Our Philosophy</p>
-            <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[#f0e6d8] mb-6 abyss-reveal">What We Stand For</h2>
-            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[rgba(201,164,92,0.4)] to-transparent mx-auto abyss-reveal" />
+            <p className="text-[var(--gold)] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Our Philosophy</p>
+            <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[var(--text-primary)] mb-6 abyss-reveal">What We Stand For</h2>
+            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[var(--gold-text-40)] to-transparent mx-auto abyss-reveal" />
           </div>
 
           <div className="grid md:grid-cols-3 gap-5">
             {philosophyItems.map((item, i) => (
               <div key={item.title} className="vault-drawer p-8 sm:p-10 rounded-sm abyss-reveal" style={{ transitionDelay: `${i * 100 + 200}ms` }}>
-                <item.icon className="drawer-icon w-8 h-8 text-[#c9a45c] mb-7 opacity-60" />
-                <h3 className="font-display text-[1.5rem] font-semibold text-[#f0e6d8] mb-3 leading-tight">{item.title}</h3>
-                <p className="text-[#6a5d4e] text-[0.875rem] leading-[1.7]">{item.desc}</p>
+                <item.icon className="drawer-icon w-8 h-8 text-[var(--gold)] mb-7 opacity-60" />
+                <h3 className="font-display text-[1.5rem] font-semibold text-[var(--text-primary)] mb-3 leading-tight">{item.title}</h3>
+                <p className="text-[var(--text-muted)] text-[0.875rem] leading-[1.7]">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -106,9 +106,9 @@ function TheFirmPage() {
       <section className="relative py-32 sm:py-40 px-4">
         <div className="max-w-[72rem] mx-auto">
           <div className="text-center mb-20 sm:mb-24">
-            <p className="text-[#c9a45c] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Leadership</p>
-            <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[#f0e6d8] mb-6 abyss-reveal">Meet The Team</h2>
-            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[rgba(201,164,92,0.4)] to-transparent mx-auto abyss-reveal" />
+            <p className="text-[var(--gold)] text-[0.7rem] tracking-[0.35em] uppercase mb-5 font-semibold abyss-reveal">Leadership</p>
+            <h2 className="font-display text-[clamp(2.5rem,5vw,4.5rem)] font-semibold text-[var(--text-primary)] mb-6 abyss-reveal">Meet The Team</h2>
+            <div className="w-20 h-px bg-gradient-to-r from-transparent via-[var(--gold-text-40)] to-transparent mx-auto abyss-reveal" />
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -137,11 +137,11 @@ function TheFirmPage() {
               <div key={m.name} className="vault-drawer p-8 sm:p-10 rounded-sm abyss-reveal" style={{ transitionDelay: `${i * 120 + 200}ms` }}>
                 <div className="absolute top-0 right-0 w-48 h-48 bg-[radial-gradient(circle,rgba(201,164,92,0.03),transparent_70%)] -translate-y-1/2 translate-x-1/2" />
                 <div className="flex items-center gap-3 mb-5">
-                  <Users className="w-5 h-5 text-[#c9a45c] opacity-50" />
-                  <span className="text-[#c9a45c] text-[0.65rem] tracking-[0.2em] uppercase font-semibold">{m.role}</span>
+                  <Users className="w-5 h-5 text-[var(--gold)] opacity-50" />
+                  <span className="text-[var(--gold)] text-[0.65rem] tracking-[0.2em] uppercase font-semibold">{m.role}</span>
                 </div>
-                <h3 className="font-display text-[1.8rem] sm:text-[2.2rem] font-semibold text-[#f0e6d8] mb-3 leading-tight">{m.name}</h3>
-                <p className="text-[#6a5d4e] text-[0.875rem] leading-[1.7]">{m.detail}</p>
+                <h3 className="font-display text-[1.8rem] sm:text-[2.2rem] font-semibold text-[var(--text-primary)] mb-3 leading-tight">{m.name}</h3>
+                <p className="text-[var(--text-muted)] text-[0.875rem] leading-[1.7]">{m.detail}</p>
               </div>
             ))}
           </div>
@@ -157,11 +157,11 @@ function TheFirmPage() {
 
       <section className="relative py-20 sm:py-24 px-4">
         <div className="text-center">
-          <div className="w-16 h-px bg-gradient-to-r from-transparent via-[rgba(201,164,92,0.25)] to-transparent mx-auto mb-10 abyss-reveal" />
-          <blockquote className="font-display text-[clamp(1.4rem,3vw,2.2rem)] text-[#c9a45c] italic leading-[1.3] max-w-3xl mx-auto abyss-reveal">
+          <div className="w-16 h-px bg-gradient-to-r from-transparent via-[var(--gold-text-20)] to-transparent mx-auto mb-10 abyss-reveal" />
+          <blockquote className="font-display text-[clamp(1.4rem,3vw,2.2rem)] text-[var(--gold)] italic leading-[1.3] max-w-3xl mx-auto abyss-reveal">
             "Truth never damages a cause that is just."
           </blockquote>
-          <p className="text-[#5a4a3a] text-[0.75rem] tracking-[0.2em] uppercase font-semibold mt-4 abyss-reveal">— Mahatma Gandhi</p>
+          <p className="text-[var(--text-faint)] text-[0.75rem] tracking-[0.2em] uppercase font-semibold mt-4 abyss-reveal">— Mahatma Gandhi</p>
         </div>
       </section>
     </main>

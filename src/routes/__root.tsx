@@ -1,6 +1,7 @@
 import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 import Footer from '../components/Footer'
 import Header from '../components/Header'
+import { ThemeProvider } from '../hooks/useTheme'
 
 import appCss from '../styles.css?url'
 
@@ -39,13 +40,16 @@ function RootDocument({ children }: { children: React.ReactNode }) {
     <html lang="en" className="dark" suppressHydrationWarning>
       <head>
         <HeadContent />
+        <script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem('aa-theme');if(t==='light')document.documentElement.setAttribute('data-theme','light'),document.documentElement.classList.remove('dark'),document.documentElement.classList.add('theme-light')}else document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()` }} />
       </head>
-      <body className="bg-[#0b0d14] text-[#e2d5c5] font-sans antialiased [overflow-wrap:anywhere]">
-        <Header />
-        <div className="pt-[60px] sm:pt-[68px]">
-          {children}
-        </div>
-        <Footer />
+      <body className="font-sans antialiased [overflow-wrap:anywhere]">
+        <ThemeProvider>
+          <Header />
+          <div className="pt-[60px] sm:pt-[68px]">
+            {children}
+          </div>
+          <Footer />
+        </ThemeProvider>
         <Scripts />
       </body>
     </html>
